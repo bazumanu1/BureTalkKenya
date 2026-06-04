@@ -1,0 +1,6 @@
+{
+  "name": "BureTalk",
+  "description": "An offline-first, peer-to-peer (P2P) voice and messaging smartphone application concept and sandbox simulator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
